@@ -1,0 +1,28 @@
+# ──────────────────────────────────────────────
+#  Paper-to-Project Pipeline — Dependencies
+# ──────────────────────────────────────────────
+
+# Core Web Framework
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+pydantic>=2.5.0
+websockets>=12.0
+
+# PDF Reading & Processing
+pdfplumber>=0.10.0
+PyPDF2>=3.0.0
+PyMuPDF>=1.23.0
+
+# Image Rendering
+Pillow>=10.0.0
+svglib>=0.9.0
+reportlab>=4.0.0
+
+# AI Provider SDKs
+google-generativeai>=0.8.0
+openai>=1.6.0
+httpx>=0.25.0
+
+# Environment & Config
+python-dotenv>=1.0.0
